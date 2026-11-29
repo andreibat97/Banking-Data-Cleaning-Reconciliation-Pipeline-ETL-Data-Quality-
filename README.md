@@ -83,6 +83,7 @@ The final analytical mart (`1,000 rows × 19 columns`) provides a single source 
 ```bash
 pip install "numpy<2.3" pandas pandera thefuzz numba ydata-profiling openpyxl
 ```
+![Executive BI Dashboard](reports/banking_ss.png)
 
 ### 2. Run the Pipeline
 Open `code.ipynb` in Jupyter Lab / VS Code and execute all cells sequentially. Make sure all 5 raw data files remain in the root directory alongside `code.ipynb`. All certified CSVs and HTML profiling reports will be exported automatically to `docs_generated/`.
