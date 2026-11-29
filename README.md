@@ -4,6 +4,8 @@
   <img src="reports/banking_ss.png" alt="Executive BI Dashboard" width="850">
 </p>
 
+👉 **[Live_dashboard](https://andreibat97.github.io/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/reports/dashboard.html)**
+
 End-to-end **Data Engineering, Data Quality, and Business Intelligence** pipeline built across **5 heterogeneous banking data sources** (*card transactions, core banking accounts, CRM/KYC records, multi-branch loan origination, and nested JSON card events*).
 
 The workflow ingests raw operational extracts containing real-world production defects—corrupt encodings, sentinel values, duplicate identities, mixed decimal/date formats, denormalized merchant names, statistical outliers, and invalid IBANs—and transforms them into **5 contract-certified Silver tables**, a unified **Customer 360° & KYC Gold mart (`kyc_table.csv`)**, automated HTML profiling reports, and an executive BI dashboard (`dashboard.pdf`).
