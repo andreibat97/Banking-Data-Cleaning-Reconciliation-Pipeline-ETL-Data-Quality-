@@ -1,5 +1,9 @@
 # Banking Data Quality, Cleaning & Reconciliation Pipeline (ETL & Governance)
 
+<p align="center">
+  <img src="reports/banking_ss.png" alt="Executive BI Dashboard" width="850">
+</p>
+
 End-to-end **Data Engineering, Data Quality, and Business Intelligence** pipeline built across **5 heterogeneous banking data sources** (*card transactions, core banking accounts, CRM/KYC records, multi-branch loan origination, and nested JSON card events*).
 
 The workflow ingests raw operational extracts containing real-world production defects—corrupt encodings, sentinel values, duplicate identities, mixed decimal/date formats, denormalized merchant names, statistical outliers, and invalid IBANs—and transforms them into **5 contract-certified Silver tables**, a unified **Customer 360° & KYC Gold mart (`kyc_table.csv`)**, automated HTML profiling reports, and an executive BI dashboard (`dash.pdf`).
@@ -83,7 +87,6 @@ The final analytical mart (`1,000 rows × 19 columns`) provides a single source 
 ```bash
 pip install "numpy<2.3" pandas pandera thefuzz numba ydata-profiling openpyxl
 ```
-![Executive BI Dashboard](reports/banking_ss.png)
 
 ### 2. Run the Pipeline
 Open `code.ipynb` in Jupyter Lab / VS Code and execute all cells sequentially. Make sure all 5 raw data files remain in the root directory alongside `code.ipynb`. All certified CSVs and HTML profiling reports will be exported automatically to `docs_generated/`.
