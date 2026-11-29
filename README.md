@@ -6,7 +6,7 @@
 
 End-to-end **Data Engineering, Data Quality, and Business Intelligence** pipeline built across **5 heterogeneous banking data sources** (*card transactions, core banking accounts, CRM/KYC records, multi-branch loan origination, and nested JSON card events*).
 
-The workflow ingests raw operational extracts containing real-world production defects—corrupt encodings, sentinel values, duplicate identities, mixed decimal/date formats, denormalized merchant names, statistical outliers, and invalid IBANs—and transforms them into **5 contract-certified Silver tables**, a unified **Customer 360° & KYC Gold mart (`kyc_table.csv`)**, automated HTML profiling reports, and an executive BI dashboard (`dash.pdf`).
+The workflow ingests raw operational extracts containing real-world production defects—corrupt encodings, sentinel values, duplicate identities, mixed decimal/date formats, denormalized merchant names, statistical outliers, and invalid IBANs—and transforms them into **5 contract-certified Silver tables**, a unified **Customer 360° & KYC Gold mart (`kyc_table.csv`)**, automated HTML profiling reports, and an executive BI dashboard (`dashboard.pdf`).
 
 ---
 
@@ -19,7 +19,7 @@ The workflow ingests raw operational extracts containing real-world production d
   * Restored missing Spanish diacritics via frequency-based clustering (protected by a `do_not_merge` exclusion list) and corrected **127 inverted customer names** and **78 postal address variants**.
 * **Cryptographic IBAN Validation & Cross-Table Reconciliation (ISO-13616):** Implemented the **Modulo 97** check-digit algorithm to detect **75 corrupted IBANs** in Core Banking (`df2`), automatically repairing **70 via cross-table lookup** against validated card events (`df5`) and remediating the remaining **5 edge cases** to achieve **100% compliance across all 1,500 accounts**.
 * **Robust Outlier Detection (MAD):** Flagged anomalous transaction amounts (`is_outlier`) per merchant using a **Modified Z-Score based on Median Absolute Deviation** (`|Z| > 3.5`).
-* **Customer 360° Gold Mart & BI Reporting:** Reconciled CRM profiles, deposit balances, active loan exposure, and deduplicated card spend into `kyc_table.csv` (1,000 unique customers), powering the 5-page executive report in `dash.pdf`.
+* **Customer 360° Gold Mart & BI Reporting:** Reconciled CRM profiles, deposit balances, active loan exposure, and deduplicated card spend into `kyc_table.csv` (1,000 unique customers), powering the 5-page executive report in `dashboard.pdf`.
 
 ---
 
@@ -45,7 +45,7 @@ The workflow ingests raw operational extracts containing real-world production d
 ├── loan_origination.xlsx          # Raw multi-branch loan origination workbook
 ├── card_events_nested.json        # Raw nested JSON card payment events
 ├── kyc_table.csv                  # Final Gold-layer Customer 360° & KYC analytical table
-├── dash.pdf                       # 5-page Executive BI Dashboard export
+├── dashboard.pdf                       # 5-page Executive BI Dashboard export
 └── docs_generated/                # Generated pipeline artifacts (created on execution)
     ├── initial_report_summary.csv # Pre-cleaning missingness & cardinality audit
     ├── clean_report_summary.csv   # Post-cleaning certification metrics
