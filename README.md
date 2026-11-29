@@ -4,7 +4,9 @@
   <img src="reports/banking_ss.png" alt="Executive BI Dashboard" width="850">
 </p>
 
-👉 **[Live_dashboard]([https://andreibat97.github.io/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/reports/dashboard.html](https://andreibat97.github.io/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/reports/KYC-dashboard.html))**
+<p align="center">
+  👉 <a href="https://andreibat97.github.io/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/reports/KYC-dashboard.html" target="_blank"><strong>Open Live Interactive Dashboard (KYC Command Center)</strong></a>
+</p>
 
 End-to-end **Data Engineering, Data Quality, and Business Intelligence** pipeline built across **5 heterogeneous banking data sources** (*card transactions, core banking accounts, CRM/KYC records, multi-branch loan origination, and nested JSON card events*).
 
