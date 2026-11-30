@@ -12,6 +12,9 @@ End-to-end **Data Engineering, Data Quality, and Business Intelligence** pipelin
 
 The workflow ingests raw operational extracts containing real-world production defects—corrupt encodings, sentinel values, duplicate identities, mixed decimal/date formats, denormalized merchant names, statistical outliers, and invalid IBANs—and transforms them into **5 contract-certified Silver tables**, a unified **Customer 360° & KYC Gold mart (`kyc_table.csv`)**, automated HTML profiling reports, and an executive BI dashboard (`dashboard.pdf`).
 
+<p align="center">
+  <img src="datasets-processed/cleaning_ss.png" alt="Example of data cleaning process" width="850">
+</p>
 ---
 
 ## Key Highlights & Results
