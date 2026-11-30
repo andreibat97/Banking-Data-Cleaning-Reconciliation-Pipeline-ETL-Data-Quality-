@@ -17,7 +17,7 @@ The workflow ingests raw operational extracts containing real-world production d
 </p>
 
 <p align="center">
-  👉 <a href="[https://github.com/andreibat97/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/blob/main/datasets-processed/comparison_df1.html](https://htmlpreview.github.io/?https://github.com/andreibat97/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/blob/main/datasets-processed/comparison_df1.html)" target="_blank"><strong>Open Live Interactive Dashboard (KYC Command Center)</strong></a>
+  👉 <a href="https://github.com/andreibat97/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/blob/main/datasets-processed/comparison_df1." target="_blank"><strong>Open Data cleaning process result</strong></a>
 </p>
 ---
 
