@@ -15,6 +15,10 @@ The workflow ingests raw operational extracts containing real-world production d
 <p align="center">
   <img src="datasets-processed/cleaning_ss.png" alt="Example of data cleaning process" width="850">
 </p>
+
+<p align="center">
+  👉 <a href="https://github.com/andreibat97/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/blob/main/datasets-processed/comparison_df1.html" target="_blank"><strong>Open Live Interactive Dashboard (KYC Command Center)</strong></a>
+</p>
 ---
 
 ## Key Highlights & Results
