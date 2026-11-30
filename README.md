@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  👉 <a href="https://andreibat97.github.io/Banking-Data-Cleaning-Reconciliation-Pipeline-ETL-Data-Quality-/reports/KYC-dashboard.html" target="_blank"><strong>Open Live Interactive Dashboard (KYC Command Center)</strong></a>
+  👉 <a href="https://andreibat97.github.io/Python-Banking-Data_Cleaning-Reconciliation-Data_Quality-ETL/reports/KYC-dashboard.html" target="_blank"><strong>Open Live Interactive Dashboard (KYC Command Center)</strong></a>
 </p>
 
 End-to-end **Data Engineering, Data Quality, and Business Intelligence** pipeline built across **5 heterogeneous banking data sources** (*card transactions, core banking accounts, CRM/KYC records, multi-branch loan origination, and nested JSON card events*).
