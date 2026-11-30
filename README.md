@@ -17,7 +17,7 @@ The workflow ingests raw operational extracts containing real-world production d
 </p>
 
 <p align="center">
-  👉 <a href="https://andreibat97.github.io/Python-Banking-Data_Cleaning-Reconciliation-Data_Quality-ETL/datasets-processed/df1clean_report_profile.html" target="_blank"><strong>Open example of Data cleaning process</strong></a>
+  👉 <a href="https://andreibat97.github.io/Python-Banking-Data_Cleaning-Reconciliation-Data_Quality-ETL/datasets-processed/comparison_df1.html" target="_blank"><strong>Open example of Data cleaning process</strong></a>
 </p>
 ---
 
